@@ -40,6 +40,9 @@ Admin: https://shop-malek.myshopify.com/admin
    - Once done:
      - Actions > Publish
 
+## Newsletter Popup
+- Find Klaviyo List ID [here](https://help.klaviyo.com/hc/en-us/articles/115005078647-Find-a-List-ID)
+- You can set delay, when it will show back up and all from the `Customizer`
 
 
 # Products
