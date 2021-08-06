@@ -44,6 +44,10 @@ Admin: https://shop-malek.myshopify.com/admin
 - Find Klaviyo List ID [here](https://help.klaviyo.com/hc/en-us/articles/115005078647-Find-a-List-ID)
 - You can set delay, when it will show back up and all from the `Customizer`
 
+# Collections
+- To add products to Collections, you can add new conditions, remove them or make it so you can add Product Manually.
+- Here you will see the conditions in which products will be added the `Linens` collection 
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.48.25_PM.png?v=1628293730)
 
 # Products
 
