@@ -81,6 +81,62 @@ https://help.shopify.com/en/manual/products/details/sku
 
 ### Care: 
 - Lives in the product detail area 
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.29.46_PM.png?v=1628292614)
+
+### Branded Content:
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.30.02_PM.png?v=1628292629)
+
+### Branded Slideshow
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.33.50_PM.png?v=1628293221)
+
+### Branded Icon Set
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.30.42_PM.png?v=1628293192)
+
+### Informational Product Render
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.34.06_PM.png?v=1628293206)
+
+### Material Highlights
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.31.02_PM.png?v=1628293239)
+
+# Covet Instagram Feeds
+- `Apps` > `Covet.pics`
+- Make sure you’re signed into Instagram and Facebook business and hook your account up. 
+
+## Links & Guide
+
+***Links to reference for shop maintenance/management***
+
+**General Help Center:**
+- https://help.shopify.com/en/manual/intro-to-shopify
+
+**Set up packing slip:**
+- https://help.shopify.com/en/manual/orders/packing-slips
+
+**Email template:**
+- https://help.shopify.com/en/manual/sell-online/notifications/edit-template,
+
+**Shipping:**
+- https://help.shopify.com/en/manual/shipping,
+- https://muskoka-living-ca-dev.myshopify.com/admin/settings/shipping
+
+**Taxes:**
+- https://help.shopify.com/en/manual/taxes,
+
+**Getting paid:**
+- https://help.shopify.com/en/manual/payments/getting-paid#how-you-get-paid,
+- https://help.shopify.com/en/manual/payments
+
+**Banking info:**
+- https://help.shopify.com/en/manual/payments/shopify-payments/setting-up-shopify-payments
+
+**Test orders:**
+- https://help.shopify.com/en/manual/checkout-settings/test-orders
+
+**Connect to QB:**
+- https://www.webgility.com/integrations/shopify,
+- https://apps.shopify.com/ecc-quickbooks-integration-for-shopify?surface_detail=quickbooks&surface_inter_position=1&surface_intra_position=5&surface_type=search or
+- https://apps.shopify.com/ecc-cloud-quickbooks-online-integration?surface_detail=quickbooks&surface_inter_position=1&surface_intra_position=11&surface_type=search
+
 
 
 
