@@ -52,7 +52,7 @@ Admin: https://shop-malek.myshopify.com/admin
 # Products
 
 - **Product Image Dimensions:** _2000x2850_
-- **Sheets:** Model after [Precal Fitted Sheet](https://shop-malek.myshopify.com/admin/products/6758238027961)
+- **Sheets:** Model after [Percale Fitted Sheet](https://shop-malek.myshopify.com/admin/products/6758238027961)
 - **Mattress:** Model after [https://shop-malek.myshopify.com/admin/products/6771827146937](The Classic Malek Mattress)
 - **Product Type:** _This will determine the collection_
 
