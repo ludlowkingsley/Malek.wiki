@@ -2,10 +2,14 @@ Sitemap: https://shop-malek.myshopify.com/sitemap.xml
 
 Admin: https://shop-malek.myshopify.com/admin
 
+
+
 # Navigation
 
-- Online Store > Navigation
+- `Online Store` > `Navigation`
 - Reordering by grabbing this icon and moving where you’d like: ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_3.41.34_PM.png?v=1628289721)
+
+
 
 ### Main Menu
 
@@ -13,7 +17,76 @@ Admin: https://shop-malek.myshopify.com/admin
 - **Second Link:** List Title
 > - This will be a title, won't link out to anything
 - **Third Link:** Collection links w/ filters
-- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_3.47.01_PM.png?v=1628290031)
+
+![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_3.47.01_PM.png?v=1628290031)
+
+
+
+### Footer menu
+
+- **First link:** Title
+- **Second Link:** link
+
+- _To hide nav items, for example the blog, you can remove it from the navigation here. You’ll also be able to re-add it here when you’re ready._
+
+
+
+
+# Customize Theme
+
+**When making changes I suggest doing this:**
+- Admin > Themes > Live Theme > Actions > Duplicate
+ - Once themes is duplicated go into Customize
+   - Once done:
+     - Actions > Publish
+
+
+
+# Products
+
+- **Product Image Dimensions:** _2000x2850_
+- **Sheets:** Model after [Precal Fitted Sheet](https://shop-malek.myshopify.com/admin/products/6758238027961)
+- **Mattress:** Model after [https://shop-malek.myshopify.com/admin/products/6771827146937](The Classic Malek Mattress)
+- **Product Type:** _This will determine the collection_
+
+### Product Tags: 
+
+This will create the product filters on the `Collections` page
+  - Format like this:
+    - type-Flat Sheets
+    - feel-Soft & Silky Sateen
+    - These will show up without the “feel-”, “type-”. These just sort them for the filter
+
+### Variants
+- https://help.shopify.com/en/manual/products/variants/add-variants
+- Configure prices, images here.
+- Order Variants depending on the order of the images.
+  - Since `Color` will typically have the same image for each variant, these should come first. This will help create Image Groups
+- **Images:**
+  - Make sure each group of photos follows the variants `Featured Image`.
+  - The Featured Images + Groups should also follow the order of the Variants. 
+  - Should look like this: 
+  - ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.25.54_PM.png?v=1628292367)
+
+### SKUS
+https://help.shopify.com/en/manual/products/details/sku
+
+# Custom Fields
+
+- `Product` > `More Actions` > `Edit Custom Fields`
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.28.12_PM.png?v=1628292502)
+
+### Short Description:
+- Excerpt shown on featured product sections/product lists
+
+### Care: 
+- Lives in the product detail area 
+
+
+
+
+
+
 
 
 
