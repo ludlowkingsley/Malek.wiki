@@ -78,6 +78,11 @@ This will create the product filters on the `Collections` page
 ### SKUS
 https://help.shopify.com/en/manual/products/details/sku
 
+# Bundles
+
+**Create New Bundle:**
+![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-23_at_4.00.41_PM.png?v=1629756109)
+
 # Custom Fields
 
 - `Product` > `More Actions` > `Edit Custom Fields`
