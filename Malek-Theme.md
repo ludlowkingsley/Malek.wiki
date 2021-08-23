@@ -83,6 +83,18 @@ https://help.shopify.com/en/manual/products/details/sku
 **Create New Bundle:**
 ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-23_at_4.00.41_PM.png?v=1629756109)
 
+**Select Bundle:**
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-23_at_4.02.50_PM.png?v=1629756231)
+
+- This will be the product that contains each bundle components
+- Make sure to select Product with Variants
+
+**Select Bundle Components:**
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-23_at_4.03.39_PM.png?v=1629756245)
+
+- Select Bundle Items and Quantities. 
+- Bundle Items should have matching variants
+
 # Custom Fields
 
 - `Product` > `More Actions` > `Edit Custom Fields`
