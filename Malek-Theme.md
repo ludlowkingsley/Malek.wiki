@@ -2,6 +2,10 @@ Sitemap: https://shop-malek.myshopify.com/sitemap.xml
 
 Admin: https://shop-malek.myshopify.com/admin
 
+## Photo Dimensions
+
+- **Home Hero:** 1790x965
+- **Product Image:**  _2000x2850_
 
 
 # Navigation
