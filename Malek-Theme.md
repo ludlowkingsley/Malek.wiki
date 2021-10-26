@@ -4,8 +4,26 @@ Admin: https://shop-malek.myshopify.com/admin
 
 ## Photo Dimensions
 
+### Home
 - **Home Hero:** 1790x965
-- **Product Image:**  _2000x2850_
+
+### Product / Collection
+- **Product Image:**  2000x2850
+- **Collection Image:** 1000x500
+
+### Care Guide / Our Materials
+- **All Images**: 1500x975
+
+### Malek Family
+- **Profile shots:** 440x600
+- **Our History:** 1000x1000
+
+## Careers
+- **Full width image:** 1790x645
+
+### General
+- **Cropped Slideshow:**  1500x975
+
 
 
 # Navigation
