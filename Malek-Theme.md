@@ -78,6 +78,7 @@ Admin: https://shop-malek.myshopify.com/admin
 - **Mattress:** Model after [https://shop-malek.myshopify.com/admin/products/6771827146937](The Classic Malek Mattress)
 - **Product Type:** _This will determine the collection_
 
+
 ### Product Tags: 
 
 This will create the product filters on the `Collections` page
@@ -121,6 +122,10 @@ https://help.shopify.com/en/manual/products/details/sku
 
 - `Product` > `More Actions` > `Edit Custom Fields`
 - ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2021-08-06_at_4.28.12_PM.png?v=1628292502)
+
+### Colors/Swatches:
+- Navigate to `Globals` > `Edit Globals` > `Colors`
+- ![](https://cdn.shopify.com/s/files/1/0526/4290/6297/files/Screen_Shot_2022-02-02_at_5.39.02_PM.png?v=1643841560)
 
 ### Short Description:
 - Excerpt shown on featured product sections/product lists
